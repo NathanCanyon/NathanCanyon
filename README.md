@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm NathanCanyon 🛰️
 
-<!--
-**NathanCanyon/NathanCanyon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer. Making bits behave.
 
-Here are some ideas to get you started:
+> Hey there. Backend engineer, TypeScript & Next.js enjoyer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `C++` · `JavaScript & React` · `Java` · `Julia` · `Go` · `C++ & Python`
+
+### Languages
+
+- Native Japanese, fluent Dutch
+
+### Beyond code
+
+- Loves fantasy books and history
+- Usually outside when the weather cooperates
+
+### About me
+
+- 🔭 Currently building a self-hosted dashboard
+- 🌱 Learning Finnish and Czech
+- 💬 Ask me about debugging
+
+### Things I'm into
+
+- side projects
+- debugging
+- testing
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
